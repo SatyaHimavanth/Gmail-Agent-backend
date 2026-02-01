@@ -1,0 +1,19 @@
+[project]
+name = "gmail-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.14.3",
+    "fastapi>=0.128.0",
+    "google-auth-oauthlib>=1.2.4",
+    "langchain>=1.2.7",
+    "langchain-community>=0.4.1",
+    "langchain-core>=1.2.7",
+    "langchain-google-community>=3.0.5",
+    "langchain-openai>=1.1.7",
+    "langgraph>=1.0.7",
+    "python-dotenv>=1.2.1",
+    "uvicorn>=0.40.0",
+]
